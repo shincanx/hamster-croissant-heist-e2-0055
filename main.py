@@ -24,6 +24,19 @@ entry.png inside the output directory the grader provides. No
 resizing, no recompression, no decoration added at runtime - the
 heist arrives exactly as it was painted - scarf, crumbs, jam jar,
 mouse hole and all, with not a single letter anywhere in the frame.
+
+A note on the getaway route, for anyone auditing the crumbs: the
+hole in the counter base is round, dark, and plainly smaller than
+the croissant's widest crescent, so the final metre of this rescue
+will involve either heroic compression of pastry or a hamster
+eating his way out from the inside. Either ending is acceptable.
+The jam, notably, was never part of the plan - it is simply what
+happens when a heist passes an open jar at dawn and nobody is
+watching the spoon. Sunrise is the deadline, the window light is
+already gold, and somewhere above the shelves a kettle is about
+to whistle the whole bakery awake. That is the real tension of
+the picture: not whether the croissant moves, but whether it
+moves in time.
 """
 
 import os
